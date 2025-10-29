@@ -119,6 +119,23 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &194060632 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b6cf603f67ced9a4f974af4a0f2ab488, type: 3}
+  m_PrefabInstance: {fileID: 562279482}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &194060633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194060632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32c4af8cdd8566649a74395ed357bdb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotateText
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -454,7 +471,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b6cf603f67ced9a4f974af4a0f2ab488, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 194060633}
   m_SourcePrefab: {fileID: 100100000, guid: b6cf603f67ced9a4f974af4a0f2ab488, type: 3}
 --- !u!1 &832575517
 GameObject:
