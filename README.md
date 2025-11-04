@@ -3,15 +3,15 @@
 
 # 結果画像
 
-![結果](Movie_001.gif)
+![結果](Scene1_Movie.gif)
 
-![結果](Movie_002.gif)
+![結果](Scene2_Movie.gif)
 
-![結果](Movie_003.gif)
+![結果](Scene3_Movie.gif)
 
-![結果](Movie_004.gif)
+![結果](Scene4_Movie.gif)
 
-- 工夫した点：xxx
+- 工夫した点：中心から左右に向かって光が動くようにした
 
 # 進め方
 
